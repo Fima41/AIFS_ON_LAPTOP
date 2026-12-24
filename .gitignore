@@ -1,0 +1,29 @@
+# Data, model weights and results stay out of the repository
+*.csv
+*.parquet
+*.nc
+*.zarr/
+*.grib
+*.grib2
+*.npz
+*.npy
+*.pkl
+*.ckpt
+*.pt
+*.pth
+*.onnx
+data/
+checkpoints/
+logs/
+
+# Secrets
+.env
+.cdsapirc
+*token*
+*credentials*
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
